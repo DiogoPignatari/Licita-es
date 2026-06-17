@@ -1,0 +1,133 @@
+{
+  "source": "SISLOG-GO",
+  "sources": [
+    {
+      "source": "SISLOG-GO",
+      "total": 13,
+      "sourceUrl": "https://sislog.go.gov.br/PanelAquisicao?interno=sim"
+    }
+  ],
+  "errors": [],
+  "total": 13,
+  "keywords": [
+    "construcao modular",
+    "sistema modular",
+    "ambiente modular",
+    "edificacao modular",
+    "modulo habitacional",
+    "unidade modular",
+    "salas modulares",
+    "sala modular",
+    "predio modular",
+    "predio pre-fabricado",
+    "obra modular",
+    "projeto modular",
+    "construcao industrializada",
+    "sistema construtivo industrializado",
+    "unidade habitacional",
+    "unidades habitacionais",
+    "provisao de unidades habitacionais",
+    "habitacao de interesse social",
+    "moradia popular",
+    "escola",
+    "unidade escolar",
+    "educacao infantil",
+    "unidade de ensino",
+    "creche",
+    "modulo escolar",
+    "creche modular",
+    "ubs modular",
+    "unidade de saude modular",
+    "obra",
+    "construcao",
+    "construir",
+    "execucao",
+    "execucao de obra",
+    "servicos de engenharia",
+    "engenharia",
+    "instalacao",
+    "montagem",
+    "implantacao",
+    "fornecimento e instalacao",
+    "edificacao",
+    "projeto executivo",
+    "projeto arquitetonico",
+    "base civil",
+    "estrutura metalica",
+    "fundacao",
+    "terraplenagem",
+    "habitacional",
+    "pre-fabricado",
+    "pre moldado",
+    "pre-fabricada",
+    "pre moldada",
+    "container habitacional",
+    "container modular",
+    "conteiner habitacional",
+    "conteiner",
+    "steel frame",
+    "wood frame",
+    "painel isotermico",
+    "painel termoacustico",
+    "painel sandwich",
+    "modulo construtivo",
+    "estrutura modular",
+    "sistema construtivo"
+  ],
+  "results": [
+    {
+      "source": "SISLOG-GO",
+      "id": "120914",
+      "number": "37/2026",
+      "object": "Fornecimento e instalação de ambiente modular",
+      "promoter": "TJ - TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS",
+      "publicationDate": "12/06/2026 08:00",
+      "modality": "Pregão Eletrônico",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120914",
+      "objetoCompra": "Fornecimento e instalação de ambiente modular",
+      "informacaoComplementar": "37/2026 TJ - TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS Pregão Eletrônico Em Andamento 12/06/2026 08:00",
+      "modalidadeNome": "Pregão Eletrônico",
+      "dataPublicacaoPncp": "12/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120914",
+      "summary": "Fornecimento e instalação de ambiente modular",
+      "triage": {
+        "score": 86,
+        "hits": [
+          "ambiente modular",
+          "instalacao",
+          "fornecimento e instalacao",
+          "pregao"
+        ],
+        "userHits": [
+          "ambiente modular",
+          "instalacao",
+          "fornecimento e instalacao"
+        ],
+        "strongHits": [
+          "ambiente modular"
+        ],
+        "constructionHits": [
+          "instalacao",
+          "fornecimento e instalacao"
+        ],
+        "materialHits": [],
+        "officialHits": [
+          "pregao"
+        ],
+        "negativeHits": [],
+        "eligible": true,
+        "relevanceReason": "Obra/projeto com sinal modular ou correlato",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "12/06/2026 08:00",
+        "recommendation": "Alta prioridade"
+      }
+    }
+  ]
+}

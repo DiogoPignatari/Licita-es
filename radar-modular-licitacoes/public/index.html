@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Radar Modular | Licitacoes</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="app-header">
+      <div>
+        <p class="eyebrow">Monitor oficial de oportunidades</p>
+        <h1>Radar Modular</h1>
+        <span>PNCP, Portal da Transparencia, Diario Oficial, BLL e SISLOG-GO com triagem por tags configuraveis.</span>
+      </div>
+      <div class="header-actions">
+        <a class="header-link" href="https://pncp.gov.br/api/consulta/swagger-ui/index.html" target="_blank" rel="noreferrer">API PNCP</a>
+        <a class="header-link" href="https://api.portaldatransparencia.gov.br/swagger-ui/index.html" target="_blank" rel="noreferrer">API Transparencia</a>
+      </div>
+    </header>
+
+    <main class="shell">
+      <nav class="tabs" aria-label="Areas da plataforma">
+        <button class="tab-button active" type="button" data-tab="searchView">Busca</button>
+        <button class="tab-button" type="button" data-tab="settingsView">Tags e pesos</button>
+      </nav>
+
+      <section id="searchView" class="tab-view active">
+        <section class="filters" aria-label="Filtros de busca">
+          <label>
+            Data inicial da pesquisa
+            <input id="startDate" type="date">
+          </label>
+          <label>
+            Modalidade PNCP
+            <select id="modality">
+              <option value="all">Todas as modalidades</option>
+              <option value="6">Pregao eletronico</option>
+              <option value="7">Pregao presencial</option>
+              <option value="4">Concorrencia eletronica</option>
+              <option value="5">Concorrencia presencial</option>
+              <option value="8">Dispensa</option>
+              <option value="9">Inexigibilidade</option>
+            </select>
+          </label>
+          <label>
+            Escopo PNCP
+            <select id="pncpMode">
+              <option value="proposta">Propostas abertas</option>
+              <option value="publicacao">Publicacoes recentes</option>
+            </select>
+          </label>
+          <label>
+            Fontes oficiais
+            <select id="sources">
+              <option value="pncp,dou,bll,sislog-go">PNCP + DOU + BLL + SISLOG-GO</option>
+              <option value="pncp,portal-transparencia,dou,bll,sislog-go">PNCP + Transparencia + DOU + BLL + SISLOG-GO</option>
+              <option value="portal-transparencia">Somente Portal da Transparencia</option>
+              <option value="pncp,portal-transparencia">PNCP + Portal da Transparencia</option>
+              <option value="sislog-go">Somente SISLOG-GO</option>
+              <option value="pncp,sislog-go">PNCP + SISLOG-GO</option>
+              <option value="bll,sislog-go">BLL + SISLOG-GO</option>
+              <option value="pncp,dou,bll">PNCP + DOU + BLL</option>
+              <option value="pncp,bll">PNCP + BLL</option>
+              <option value="bll">Somente BLL Compras</option>
+              <option value="pncp,dou">PNCP + DOU</option>
+              <option value="pncp">Somente PNCP</option>
+              <option value="dou">Somente DOU</option>
+            </select>
+          </label>
+          <label>
+            Orgaos Portal Transparencia
+            <input id="portalOrgaos" type="text" value="26000,36000,39000,53000,56000,30000,52000">
+          </label>
+          <button id="searchButton" type="button">Pesquisar</button>
+        </section>
+
+        <section class="summary" aria-live="polite">
+          <div>
+            <span id="resultCount">0</span>
+            <small>oportunidades filtradas</small>
+          </div>
+          <div>
+            <span id="minimumScoreView">&gt; 0</span>
+            <small>corte de score ativo</small>
+          </div>
+          <div>
+            <span id="sourceStatus">PNCP + DOU + BLL + SISLOG-GO</span>
+            <small>fontes em uso</small>
+          </div>
+        </section>
+
+        <section class="active-tags">
+          <div>
+            <strong>Tags usadas nesta busca</strong>
+            <p>Edite os termos e pesos na aba Tags e pesos.</p>
+          </div>
+          <div id="activeTags" class="tag-strip"></div>
+        </section>
+
+        <section class="workspace">
+          <div class="results">
+            <div class="section-title">
+              <h2>Oportunidades</h2>
+              <p id="sourceLine">Aguardando consulta nas fontes oficiais.</p>
+            </div>
+            <div id="status" class="status">Configure a janela de datas e pesquise.</div>
+            <div id="apiErrors" class="api-errors" hidden></div>
+            <div id="cards" class="cards"></div>
+          </div>
+
+          <aside class="analysis">
+            <div class="section-title">
+              <h2>Analise</h2>
+              <p>Edital, acervos tecnicos, riscos e decisao de participacao.</p>
+            </div>
+            <div id="analysisPanel" class="analysis-panel">
+              Selecione uma oportunidade para analisar.
+            </div>
+          </aside>
+        </section>
+      </section>
+
+      <section id="settingsView" class="tab-view">
+        <section class="settings-hero">
+          <div>
+            <p class="eyebrow">Motor de classificacao</p>
+            <h2>Defina o que entra na busca</h2>
+            <p>As tags abaixo controlam a busca. Para aparecer, a oportunidade precisa combinar obra/projeto com algum sinal modular ou correlato.</p>
+          </div>
+          <div class="settings-actions">
+            <button id="saveSettings" type="button">Salvar configuracao</button>
+            <button id="resetSettings" class="secondary" type="button">Restaurar padrao</button>
+          </div>
+        </section>
+
+        <section class="score-settings">
+          <label>
+            Corte para aparecer
+            <input id="minimumScore" type="number" min="0" max="0" step="1" disabled>
+          </label>
+          <label>
+            Penalidade sem contexto de obra
+            <input id="noConstructionPenalty" type="number" min="0" max="100" step="1">
+          </label>
+          <label>
+            Bonus para pregao
+            <input id="pregaoBonus" type="number" min="0" max="50" step="1">
+          </label>
+        </section>
+
+        <section id="tagEditor" class="tag-editor"></section>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

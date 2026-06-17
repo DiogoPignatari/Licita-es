@@ -1,0 +1,5 @@
+
+> licitacoes-modulares@1.0.0 start
+> node server.js
+
+Plataforma de licitacoes em http://localhost:3000

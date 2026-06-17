@@ -1,0 +1,13 @@
+{
+  "name": "licitacoes-modulares",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma web para pesquisar licitacoes publicas, baixar editais e analisar oportunidades para construcao modular.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

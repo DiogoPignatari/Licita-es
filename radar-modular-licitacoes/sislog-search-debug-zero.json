@@ -1,0 +1,618 @@
+{
+  "source": "SISLOG-GO",
+  "sources": [
+    {
+      "source": "SISLOG-GO",
+      "total": 13,
+      "sourceUrl": "https://sislog.go.gov.br/PanelAquisicao?interno=sim"
+    }
+  ],
+  "errors": [],
+  "total": 13,
+  "keywords": [
+    "construcao modular",
+    "sistema modular",
+    "edificacao modular",
+    "modulo habitacional",
+    "unidade modular",
+    "salas modulares",
+    "sala modular",
+    "predio modular",
+    "predio pre-fabricado",
+    "obra modular",
+    "projeto modular",
+    "construcao industrializada",
+    "sistema construtivo industrializado",
+    "unidade habitacional",
+    "unidades habitacionais",
+    "provisao de unidades habitacionais",
+    "habitacao de interesse social",
+    "moradia popular",
+    "escola",
+    "unidade escolar",
+    "educacao infantil",
+    "unidade de ensino",
+    "creche",
+    "modulo escolar",
+    "creche modular",
+    "ubs modular",
+    "unidade de saude modular",
+    "obra",
+    "construcao",
+    "construir",
+    "execucao",
+    "execucao de obra",
+    "servicos de engenharia",
+    "engenharia",
+    "instalacao",
+    "montagem",
+    "implantacao",
+    "fornecimento e instalacao",
+    "edificacao",
+    "projeto executivo",
+    "projeto arquitetonico",
+    "base civil",
+    "estrutura metalica",
+    "fundacao",
+    "terraplenagem",
+    "habitacional",
+    "pre-fabricado",
+    "pre moldado",
+    "pre-fabricada",
+    "pre moldada",
+    "container habitacional",
+    "container modular",
+    "conteiner habitacional",
+    "conteiner",
+    "steel frame",
+    "wood frame",
+    "painel isotermico",
+    "painel termoacustico",
+    "painel sandwich",
+    "modulo construtivo",
+    "estrutura modular",
+    "sistema construtivo"
+  ],
+  "results": [
+    {
+      "source": "SISLOG-GO",
+      "id": "121050",
+      "number": "51/2026",
+      "object": "Aquisição de café",
+      "promoter": "MP - MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS",
+      "publicationDate": "18/06/2026 08:00",
+      "modality": "Pregão Eletrônico",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=121050",
+      "objetoCompra": "Aquisição de café",
+      "informacaoComplementar": "51/2026 MP - MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS Pregão Eletrônico Em Andamento 18/06/2026 08:00",
+      "modalidadeNome": "Pregão Eletrônico",
+      "dataPublicacaoPncp": "18/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=121050",
+      "summary": "Aquisição de café",
+      "triage": {
+        "score": 0,
+        "hits": [
+          "pregao"
+        ],
+        "userHits": [],
+        "strongHits": [],
+        "constructionHits": [],
+        "materialHits": [],
+        "officialHits": [
+          "pregao"
+        ],
+        "negativeHits": [],
+        "eligible": false,
+        "relevanceReason": "Sem contexto de obra, projeto ou instalacao",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "18/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    },
+    {
+      "source": "SISLOG-GO",
+      "id": "121026",
+      "number": "42/2026",
+      "object": "Gerenciamento de resíduos sólidos - Classe II",
+      "promoter": "TJ - TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS",
+      "publicationDate": "18/06/2026 08:00",
+      "modality": "Pregão Eletrônico",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=121026",
+      "objetoCompra": "Gerenciamento de resíduos sólidos - Classe II",
+      "informacaoComplementar": "42/2026 TJ - TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS Pregão Eletrônico Em Andamento 18/06/2026 08:00",
+      "modalidadeNome": "Pregão Eletrônico",
+      "dataPublicacaoPncp": "18/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=121026",
+      "summary": "Gerenciamento de resíduos sólidos - Classe II",
+      "triage": {
+        "score": 0,
+        "hits": [
+          "pregao"
+        ],
+        "userHits": [],
+        "strongHits": [],
+        "constructionHits": [],
+        "materialHits": [],
+        "officialHits": [
+          "pregao"
+        ],
+        "negativeHits": [],
+        "eligible": false,
+        "relevanceReason": "Sem contexto de obra, projeto ou instalacao",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "18/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    },
+    {
+      "source": "SISLOG-GO",
+      "id": "121040",
+      "number": "39/2026",
+      "object": "Brinquedos Infláveis",
+      "promoter": "TJ - TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS",
+      "publicationDate": "17/06/2026 08:00",
+      "modality": "Dispensa Eletrônica",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=121040",
+      "objetoCompra": "Brinquedos Infláveis",
+      "informacaoComplementar": "39/2026 TJ - TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS Dispensa Eletrônica Em Andamento 17/06/2026 08:00",
+      "modalidadeNome": "Dispensa Eletrônica",
+      "dataPublicacaoPncp": "17/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=121040",
+      "summary": "Brinquedos Infláveis",
+      "triage": {
+        "score": 0,
+        "hits": [],
+        "userHits": [],
+        "strongHits": [],
+        "constructionHits": [],
+        "materialHits": [],
+        "officialHits": [],
+        "negativeHits": [
+          "brinquedos"
+        ],
+        "eligible": false,
+        "relevanceReason": "Excluido por compra comum/material/equipamento",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "17/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    },
+    {
+      "source": "SISLOG-GO",
+      "id": "120907",
+      "number": "38/2026",
+      "object": "Locação de terminais digitais portáteis de radiocomunicação",
+      "promoter": "TJ - TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS",
+      "publicationDate": "12/06/2026 08:00",
+      "modality": "Pregão Eletrônico",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120907",
+      "objetoCompra": "Locação de terminais digitais portáteis de radiocomunicação",
+      "informacaoComplementar": "38/2026 TJ - TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS Pregão Eletrônico Em Andamento 12/06/2026 08:00",
+      "modalidadeNome": "Pregão Eletrônico",
+      "dataPublicacaoPncp": "12/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120907",
+      "summary": "Locação de terminais digitais portáteis de radiocomunicação",
+      "triage": {
+        "score": 0,
+        "hits": [
+          "pregao"
+        ],
+        "userHits": [],
+        "strongHits": [],
+        "constructionHits": [],
+        "materialHits": [],
+        "officialHits": [
+          "pregao"
+        ],
+        "negativeHits": [],
+        "eligible": false,
+        "relevanceReason": "Sem contexto de obra, projeto ou instalacao",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "12/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    },
+    {
+      "source": "SISLOG-GO",
+      "id": "120914",
+      "number": "37/2026",
+      "object": "Fornecimento e instalação de ambiente modular",
+      "promoter": "TJ - TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS",
+      "publicationDate": "12/06/2026 08:00",
+      "modality": "Pregão Eletrônico",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120914",
+      "objetoCompra": "Fornecimento e instalação de ambiente modular",
+      "informacaoComplementar": "37/2026 TJ - TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS Pregão Eletrônico Em Andamento 12/06/2026 08:00",
+      "modalidadeNome": "Pregão Eletrônico",
+      "dataPublicacaoPncp": "12/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120914",
+      "summary": "Fornecimento e instalação de ambiente modular",
+      "triage": {
+        "score": 0,
+        "hits": [
+          "instalacao",
+          "fornecimento e instalacao",
+          "pregao"
+        ],
+        "userHits": [
+          "instalacao",
+          "fornecimento e instalacao"
+        ],
+        "strongHits": [],
+        "constructionHits": [
+          "instalacao",
+          "fornecimento e instalacao"
+        ],
+        "materialHits": [],
+        "officialHits": [
+          "pregao"
+        ],
+        "negativeHits": [],
+        "eligible": false,
+        "relevanceReason": "Sem sinal modular ou correlato",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "12/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    },
+    {
+      "source": "SISLOG-GO",
+      "id": "120900",
+      "number": "8923/2026",
+      "object": "Contratação de empresa especializada para fornecimento parcelado de carga/recarga de Gás Liquefeito de Petróleo – GLP, em botijões de 13 kg e cilindros/botijões de 45 kg",
+      "promoter": "SEMAD - SECRETARIA DE ESTADO DE MEIO AMBIENTE E DESENVOLVIMENTO SUSTENTÁVEL",
+      "publicationDate": "18/06/2026 08:00",
+      "modality": "Dispensa Eletrônica",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120900",
+      "objetoCompra": "Contratação de empresa especializada para fornecimento parcelado de carga/recarga de Gás Liquefeito de Petróleo – GLP, em botijões de 13 kg e cilindros/botijões de 45 kg",
+      "informacaoComplementar": "8923/2026 SEMAD - SECRETARIA DE ESTADO DE MEIO AMBIENTE E DESENVOLVIMENTO SUSTENTÁVEL Dispensa Eletrônica Em Andamento 18/06/2026 08:00",
+      "modalidadeNome": "Dispensa Eletrônica",
+      "dataPublicacaoPncp": "18/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120900",
+      "summary": "Contratação de empresa especializada para fornecimento parcelado de carga/recarga de Gás Liquefeito de Petróleo – GLP, em botijões de 13 kg e cilindros/botijões de 45 kg",
+      "triage": {
+        "score": 0,
+        "hits": [
+          "contratacao"
+        ],
+        "userHits": [],
+        "strongHits": [],
+        "constructionHits": [],
+        "materialHits": [],
+        "officialHits": [
+          "contratacao"
+        ],
+        "negativeHits": [],
+        "eligible": false,
+        "relevanceReason": "Sem contexto de obra, projeto ou instalacao",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "18/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    },
+    {
+      "source": "SISLOG-GO",
+      "id": "120816",
+      "number": "50/2026",
+      "object": "Aquisição de cadeiras",
+      "promoter": "MP - MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS",
+      "publicationDate": "09/06/2026 08:00",
+      "modality": "Pregão Eletrônico",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120816",
+      "objetoCompra": "Aquisição de cadeiras",
+      "informacaoComplementar": "50/2026 MP - MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS Pregão Eletrônico Em Andamento 09/06/2026 08:00",
+      "modalidadeNome": "Pregão Eletrônico",
+      "dataPublicacaoPncp": "09/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120816",
+      "summary": "Aquisição de cadeiras",
+      "triage": {
+        "score": 0,
+        "hits": [
+          "pregao"
+        ],
+        "userHits": [],
+        "strongHits": [],
+        "constructionHits": [],
+        "materialHits": [],
+        "officialHits": [
+          "pregao"
+        ],
+        "negativeHits": [],
+        "eligible": false,
+        "relevanceReason": "Sem contexto de obra, projeto ou instalacao",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "09/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    },
+    {
+      "source": "SISLOG-GO",
+      "id": "120733",
+      "number": "36/2026",
+      "object": "Botons e Medalhas",
+      "promoter": "TJ - TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS",
+      "publicationDate": "08/06/2026 08:00",
+      "modality": "Dispensa Eletrônica",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120733",
+      "objetoCompra": "Botons e Medalhas",
+      "informacaoComplementar": "36/2026 TJ - TRIBUNAL DE JUSTIÇA DO ESTADO DE GOIÁS Dispensa Eletrônica Em Andamento 08/06/2026 08:00",
+      "modalidadeNome": "Dispensa Eletrônica",
+      "dataPublicacaoPncp": "08/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120733",
+      "summary": "Botons e Medalhas",
+      "triage": {
+        "score": 0,
+        "hits": [],
+        "userHits": [],
+        "strongHits": [],
+        "constructionHits": [],
+        "materialHits": [],
+        "officialHits": [],
+        "negativeHits": [],
+        "eligible": false,
+        "relevanceReason": "Sem contexto de obra, projeto ou instalacao",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "08/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    },
+    {
+      "source": "SISLOG-GO",
+      "id": "120795",
+      "number": "63/2026",
+      "object": "2 conjuntos de letreiro e logomarca externo",
+      "promoter": "MP - MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS",
+      "publicationDate": "09/06/2026 08:00",
+      "modality": "Dispensa Eletrônica",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120795",
+      "objetoCompra": "2 conjuntos de letreiro e logomarca externo",
+      "informacaoComplementar": "63/2026 MP - MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS Dispensa Eletrônica Em Andamento 09/06/2026 08:00",
+      "modalidadeNome": "Dispensa Eletrônica",
+      "dataPublicacaoPncp": "09/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120795",
+      "summary": "2 conjuntos de letreiro e logomarca externo",
+      "triage": {
+        "score": 0,
+        "hits": [],
+        "userHits": [],
+        "strongHits": [],
+        "constructionHits": [],
+        "materialHits": [],
+        "officialHits": [],
+        "negativeHits": [],
+        "eligible": false,
+        "relevanceReason": "Sem contexto de obra, projeto ou instalacao",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "09/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    },
+    {
+      "source": "SISLOG-GO",
+      "id": "120720",
+      "number": "49/2026",
+      "object": "serviços gerais (limpeza e copa) e recepcionista",
+      "promoter": "MP - MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS",
+      "publicationDate": "03/06/2026 08:00",
+      "modality": "Pregão Eletrônico - SRP",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120720",
+      "objetoCompra": "serviços gerais (limpeza e copa) e recepcionista",
+      "informacaoComplementar": "49/2026 MP - MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS Pregão Eletrônico - SRP Em Andamento 03/06/2026 08:00",
+      "modalidadeNome": "Pregão Eletrônico - SRP",
+      "dataPublicacaoPncp": "03/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120720",
+      "summary": "serviços gerais (limpeza e copa) e recepcionista",
+      "triage": {
+        "score": 0,
+        "hits": [
+          "pregao"
+        ],
+        "userHits": [],
+        "strongHits": [],
+        "constructionHits": [],
+        "materialHits": [],
+        "officialHits": [
+          "pregao"
+        ],
+        "negativeHits": [],
+        "eligible": false,
+        "relevanceReason": "Sem contexto de obra, projeto ou instalacao",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "03/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    },
+    {
+      "source": "SISLOG-GO",
+      "id": "120740",
+      "number": "21/2026",
+      "object": "Solução de Transmissão Digital de Radiofusão",
+      "promoter": "AL - ASSEMBLÉIA LEGISLATIVA DO ESTADO DE GOIÁS",
+      "publicationDate": "08/06/2026 08:00",
+      "modality": "Pregão Eletrônico",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120740",
+      "objetoCompra": "Solução de Transmissão Digital de Radiofusão",
+      "informacaoComplementar": "21/2026 AL - ASSEMBLÉIA LEGISLATIVA DO ESTADO DE GOIÁS Pregão Eletrônico Em Andamento 08/06/2026 08:00",
+      "modalidadeNome": "Pregão Eletrônico",
+      "dataPublicacaoPncp": "08/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120740",
+      "summary": "Solução de Transmissão Digital de Radiofusão",
+      "triage": {
+        "score": 0,
+        "hits": [
+          "pregao"
+        ],
+        "userHits": [],
+        "strongHits": [],
+        "constructionHits": [],
+        "materialHits": [],
+        "officialHits": [
+          "pregao"
+        ],
+        "negativeHits": [],
+        "eligible": false,
+        "relevanceReason": "Sem contexto de obra, projeto ou instalacao",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "08/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    },
+    {
+      "source": "SISLOG-GO",
+      "id": "120718",
+      "number": "48/2026",
+      "object": "Motorista Executivo",
+      "promoter": "MP - MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS",
+      "publicationDate": "08/06/2026 08:00",
+      "modality": "Pregão Eletrônico - SRP",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120718",
+      "objetoCompra": "Motorista Executivo",
+      "informacaoComplementar": "48/2026 MP - MINISTÉRIO PÚBLICO DO ESTADO DE GOIÁS Pregão Eletrônico - SRP Em Andamento 08/06/2026 08:00",
+      "modalidadeNome": "Pregão Eletrônico - SRP",
+      "dataPublicacaoPncp": "08/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120718",
+      "summary": "Motorista Executivo",
+      "triage": {
+        "score": 0,
+        "hits": [
+          "pregao"
+        ],
+        "userHits": [],
+        "strongHits": [],
+        "constructionHits": [],
+        "materialHits": [],
+        "officialHits": [
+          "pregao"
+        ],
+        "negativeHits": [],
+        "eligible": false,
+        "relevanceReason": "Sem contexto de obra, projeto ou instalacao",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "08/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    },
+    {
+      "source": "SISLOG-GO",
+      "id": "120717",
+      "number": "10/2026",
+      "object": "Papel A4",
+      "promoter": "SECOM - SECRETARIA DE ESTADO DE COMUNICAÇÃO",
+      "publicationDate": "19/06/2026 08:00",
+      "modality": "Dispensa Eletrônica",
+      "status": "Em Andamento",
+      "url": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120717",
+      "objetoCompra": "Papel A4",
+      "informacaoComplementar": "10/2026 SECOM - SECRETARIA DE ESTADO DE COMUNICAÇÃO Dispensa Eletrônica Em Andamento 19/06/2026 08:00",
+      "modalidadeNome": "Dispensa Eletrônica",
+      "dataPublicacaoPncp": "19/06/2026 08:00",
+      "pregaoUrl": "https://sislog.go.gov.br/PanelAquisicao/DetalhesLicitacao?idLicitacao=120717",
+      "summary": "Papel A4",
+      "triage": {
+        "score": 0,
+        "hits": [],
+        "userHits": [],
+        "strongHits": [],
+        "constructionHits": [],
+        "materialHits": [],
+        "officialHits": [],
+        "negativeHits": [],
+        "eligible": false,
+        "relevanceReason": "Sem contexto de obra, projeto ou instalacao",
+        "weights": {
+          "strong": 42,
+          "construction": 18,
+          "material": 18,
+          "official": 4,
+          "negative": -80
+        },
+        "openingDate": "19/06/2026 08:00",
+        "recommendation": "Baixa aderencia inicial"
+      }
+    }
+  ]
+}
